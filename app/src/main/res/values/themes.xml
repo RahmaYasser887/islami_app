@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Islami" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorPrimaryContainer">@color/primary</item>
+        <item name="colorSecondaryContainer">@color/primary</item>
+    </style>
+
+    <style name="Theme.Islami" parent="Base.Theme.Islami" />
+
+    <style name="ToolbarTheme" parent="@style/ThemeOverlay.AppCompat">
+        <item name="colorControlNormal">@color/primary</item>
+    </style>
+
+</resources>

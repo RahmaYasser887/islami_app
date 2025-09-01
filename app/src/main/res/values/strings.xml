@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Islami</string>
+    <string name="quran_navigation">Quran</string>
+    <string name="hadeth_navigation">Hadeth</string>
+    <string name="sebha_navigation">Sebha</string>
+    <string name="radio_navigation">Radio</string>
+    <array name="azkarList">
+        <item >سبحان الله </item>
+        <item >الحمد لله </item>
+        <item >لا اله الا الله </item>
+        <item > الله اكبر </item>
+    </array>
+</resources>

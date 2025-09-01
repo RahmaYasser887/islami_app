@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:elevation="0dp"
+    android:background="@color/darkGray"
+    app:theme="@style/ToolbarTheme"
+    android:id="@+id/toolBar"
+    android:layout_height="wrap_content">
+    <TextView
+        android:layout_width="wrap_content"
+        tools:text="Sura Name"
+        android:id="@+id/toolbar_title"
+        android:textColor="@color/primary"
+        android:layout_gravity="center"
+        android:textSize="22sp"
+        android:layout_height="wrap_content"/>
+</androidx.appcompat.widget.Toolbar>
+
+
