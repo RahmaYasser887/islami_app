@@ -17,7 +17,7 @@
 
     <item
         android:id="@+id/radio_navigation"
-        android:icon="@drawable/radio"
+        android:icon="@drawable/radio_img"
         android:title="@string/radio_navigation"/>
 
 
